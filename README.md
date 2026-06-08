@@ -17,7 +17,7 @@ This project bridges a custom **LangGraph** AI agent workflow with a responsive 
 
 ---
 
-## 🧠 Agent Architecture
+## Agent Architecture
 
 The backend of the data cleaning agent is structured as a stateful flow graph using **LangGraph**. It routes user requests dynamically based on intent and coordinates tool actions:
 
